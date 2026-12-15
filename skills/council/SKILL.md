@@ -14,9 +14,7 @@ description: >-
 
 Bring in delegates to help with the user's request, usually for review
 or feedback. Use one strong model from each of two different providers, at
-medium reasoning effort, unless other instructions are given. By default, use:
-- GPT 6.2 Sol Medium
-- Gemini 4 Neon Medium
+medium reasoning effort, unless other instructions are given.
 
 In T3 Code, use `orchestrator_capabilities` to resolve the models, then
 `delegate_task` to start one delegate per model in parallel. Elsewhere, use
@@ -27,8 +25,7 @@ Give each delegate the request and relevant context. For review or feedback,
 keep their work read-only. Collect their responses and summarize the useful
 findings, disagreements, and recommended next steps.
 
-
-For a code review, ask each delegate for a score out of 10.
+Ask each delegate for a score out of 10.
 Tell code-review delegates not to deduct points for missing permanent tests on
 narrow fixes, UI polish, or exotic edges when the author provides verification
 proof, and to flag low-value or redundant new tests in the diff.
